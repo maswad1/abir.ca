@@ -3,7 +3,7 @@
 Scope: this repository only. Do not mix in other projects.
 
 ## Start of each session
-1. Read PROJECT_STATUS.md, GOOGLE_DRIVE_REFERENCE.md and CHANGELOG.md.
+1. Read ABOUT.md, TECHNICAL_SETUP.md, PROJECT_STATUS.md, GOOGLE_DRIVE_REFERENCE.md and CHANGELOG.md.
 2. Check current branch, latest changes and relevant files; reconcile documentation with code.
 3. Use authorized Drive access for source/reference material when needed. Never expose private Drive URLs, IDs, credentials, personal records or unpublished source material in this public repository.
 4. Treat prior chat notes as context, not authority to make unrelated changes.
@@ -21,3 +21,6 @@ Scope: this repository only. Do not mix in other projects.
 For each substantive change, update PROJECT_STATUS.md with implementation/decisions/open items and CHANGELOG.md with date, summary and tests/limitations. Update GOOGLE_DRIVE_REFERENCE.md when source locations change. Update this file only when the working rules change. Include documentation in the same change set where possible; mark unverified details explicitly. Never publish private access details in any of these files.
 
 When handing off, state the current status, files changed, evidence/tests and next unresolved action.
+
+## Shared documentation convention
+ABOUT.md holds project background and detailed content; TECHNICAL_SETUP.md holds registrar, DNS, hosting, stack and integration configuration. PROJECT_STATUS.md tracks progress, and CHANGELOG.md records changes. Keep secrets out of documentation. Update technical setup only from verified evidence, labeling owner-reported details.
